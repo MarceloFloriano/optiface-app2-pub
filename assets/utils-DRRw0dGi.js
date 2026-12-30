@@ -1,0 +1,1 @@
+import{u as o}from"./index-C-bORGbl.js";import{bQ as i}from"./index-ji8s0tTB.js";import"./date-Crc03ISB.js";import"./authToken-l31t7EXa.js";import"./visagismo-DKr_S__0.js";import"./catalogoArmacao-C0ND4GhP.js";const u=i(({app:t})=>{t.config.globalProperties.$utils=o,globalThis.$utils=o});export{u as default};
